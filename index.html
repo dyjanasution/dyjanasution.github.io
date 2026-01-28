@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ML Engineer Portfolio - Showcasing cutting-edge machine learning projects and research">
+    <title>ML Engineer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">ML Engineer</span>
+                <span class="logo-bracket">/&gt;</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#research" class="nav-link">Research</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Machine Learning</span>
+                    <br>Engineer & Researcher
+                </h1>
+                <p class="hero-subtitle">Transforming data into intelligent solutions</p>
+                <p class="hero-description">
+                    Specializing in deep learning, computer vision, and NLP to build innovative AI systems
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get In Touch</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="neural-network">
+                    <div class="network-layer" id="layer1"></div>
+                    <div class="network-layer" id="layer2"></div>
+                    <div class="network-layer" id="layer3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01.</span>
+                About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        Hello! I'm a passionate machine learning engineer with expertise in developing
+                        and deploying state-of-the-art AI models. My journey in ML combines strong theoretical
+                        foundations with practical implementation skills.
+                    </p>
+                    <p>
+                        I specialize in creating end-to-end machine learning pipelines, from data preprocessing
+                        and model development to deployment and monitoring. My work focuses on solving real-world
+                        problems using cutting-edge techniques in deep learning, computer vision, and natural
+                        language processing.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-brain"></i>
+                            <div>
+                                <h3>Deep Learning</h3>
+                                <p>Neural networks, transformers, CNNs</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-eye"></i>
+                            <div>
+                                <h3>Computer Vision</h3>
+                                <p>Object detection, image segmentation</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-language"></i>
+                            <div>
+                                <h3>NLP</h3>
+                                <p>LLMs, text classification, generation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-container">
+                    <h3 class="skills-title">Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4><i class="fas fa-code"></i> Languages</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">R</span>
+                                <span class="skill-tag">SQL</span>
+                                <span class="skill-tag">C++</span>
+                                <span class="skill-tag">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-robot"></i> ML Frameworks</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">PyTorch</span>
+                                <span class="skill-tag">TensorFlow</span>
+                                <span class="skill-tag">Scikit-learn</span>
+                                <span class="skill-tag">Keras</span>
+                                <span class="skill-tag">Hugging Face</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-tools"></i> Tools & Platforms</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Docker</span>
+                                <span class="skill-tag">AWS</span>
+                                <span class="skill-tag">GCP</span>
+                                <span class="skill-tag">Git</span>
+                                <span class="skill-tag">MLflow</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-database"></i> Data Science</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Pandas</span>
+                                <span class="skill-tag">NumPy</span>
+                                <span class="skill-tag">OpenCV</span>
+                                <span class="skill-tag">Spark</span>
+                                <span class="skill-tag">Jupyter</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02.</span>
+                Featured Projects
+            </h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="cv">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View Demo"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link" aria-label="View Code"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <img src="assets/projects/project1.jpg" alt="Object Detection System" onerror="this.style.background='linear-gradient(135deg, #667eea 0%, #764ba2 100%)'">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Computer Vision</div>
+                        <h3 class="project-title">Real-Time Object Detection System</h3>
+                        <p class="project-description">
+                            Developed a custom YOLO-based object detection model achieving 95% mAP on custom dataset.
+                            Optimized for edge deployment with 30+ FPS on mobile devices.
+                        </p>
+                        <div class="project-tech">
+                            <span>PyTorch</span>
+                            <span>YOLO</span>
+                            <span>ONNX</span>
+                            <span>OpenCV</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="nlp">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View Demo"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link" aria-label="View Code"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <img src="assets/projects/project2.jpg" alt="NLP Sentiment Analyzer" onerror="this.style.background='linear-gradient(135deg, #f093fb 0%, #f5576c 100%)'">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Natural Language Processing</div>
+                        <h3 class="project-title">Multi-lingual Sentiment Analysis</h3>
+                        <p class="project-description">
+                            Fine-tuned transformer models for sentiment analysis across 10 languages.
+                            Deployed as REST API serving 1000+ requests per second with 92% accuracy.
+                        </p>
+                        <div class="project-tech">
+                            <span>Transformers</span>
+                            <span>BERT</span>
+                            <span>FastAPI</span>
+                            <span>Docker</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="deep-learning">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View Demo"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link" aria-label="View Code"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <img src="assets/projects/project3.jpg" alt="GAN Image Generator" onerror="this.style.background='linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)'">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Deep Learning</div>
+                        <h3 class="project-title">StyleGAN-based Image Synthesis</h3>
+                        <p class="project-description">
+                            Implemented and trained StyleGAN2 for high-resolution image generation.
+                            Created interactive web interface for style mixing and latent space exploration.
+                        </p>
+                        <div class="project-tech">
+                            <span>GAN</span>
+                            <span>PyTorch</span>
+                            <span>CUDA</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="mlops">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View Demo"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link" aria-label="View Code"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <img src="assets/projects/project4.jpg" alt="ML Pipeline" onerror="this.style.background='linear-gradient(135deg, #fa709a 0%, #fee140 100%)'">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">MLOps</div>
+                        <h3 class="project-title">End-to-End ML Pipeline Platform</h3>
+                        <p class="project-description">
+                            Built automated ML pipeline with data versioning, model training, validation,
+                            and deployment. Integrated A/B testing and monitoring dashboard.
+                        </p>
+                        <div class="project-tech">
+                            <span>MLflow</span>
+                            <span>Kubernetes</span>
+                            <span>AWS</span>
+                            <span>Airflow</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-category="rl">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View Demo"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link" aria-label="View Code"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <img src="assets/projects/project5.jpg" alt="RL Agent" onerror="this.style.background='linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)'">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Reinforcement Learning</div>
+                        <h3 class="project-title">Autonomous Game-Playing Agent</h3>
+                        <p class="project-description">
+                            Developed DQN-based agent that learns to play complex strategy games.
+                            Achieved superhuman performance through self-play and curriculum learning.
+                        </p>
+                        <div class="project-tech">
+                            <span>RL</span>
+                            <span>DQN</span>
+                            <span>OpenAI Gym</span>
+                            <span>Ray</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-category="cv">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View Demo"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link" aria-label="View Code"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <img src="assets/projects/project6.jpg" alt="Medical Imaging" onerror="this.style.background='linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%)'">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Medical AI</div>
+                        <h3 class="project-title">Medical Image Segmentation</h3>
+                        <p class="project-description">
+                            Created U-Net based model for tumor segmentation in MRI scans.
+                            Achieved 98% Dice coefficient with explainable AI visualization.
+                        </p>
+                        <div class="project-tech">
+                            <span>U-Net</span>
+                            <span>TensorFlow</span>
+                            <span>DICOM</span>
+                            <span>Grad-CAM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research" class="research">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03.</span>
+                Research & Publications
+            </h2>
+            <div class="research-content">
+                <div class="research-intro">
+                    <p>Contributing to the advancement of machine learning through published research and open-source contributions.</p>
+                </div>
+                <div class="publications-list">
+                    <div class="publication-item">
+                        <div class="publication-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="publication-content">
+                            <h3 class="publication-title">Efficient Attention Mechanisms for Large-Scale Vision Transformers</h3>
+                            <p class="publication-meta">
+                                <span class="publication-venue">NeurIPS 2024</span>
+                                <span class="publication-authors">First Author</span>
+                            </p>
+                            <p class="publication-description">
+                                Proposed novel attention mechanism reducing computational complexity from O(n²) to O(n log n)
+                                while maintaining competitive accuracy on ImageNet.
+                            </p>
+                            <div class="publication-links">
+                                <a href="#" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
+                                <a href="#" class="pub-link"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="pub-link"><i class="fas fa-quote-right"></i> Cite</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="publication-item">
+                        <div class="publication-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="publication-content">
+                            <h3 class="publication-title">Self-Supervised Learning for Medical Image Analysis</h3>
+                            <p class="publication-meta">
+                                <span class="publication-venue">ICCV 2023</span>
+                                <span class="publication-authors">Co-author</span>
+                            </p>
+                            <p class="publication-description">
+                                Developed contrastive learning framework for medical imaging achieving state-of-the-art
+                                performance with 10x less labeled data.
+                            </p>
+                            <div class="publication-links">
+                                <a href="#" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
+                                <a href="#" class="pub-link"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="pub-link"><i class="fas fa-quote-right"></i> Cite</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="publication-item">
+                        <div class="publication-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="publication-content">
+                            <h3 class="publication-title">Federated Learning with Differential Privacy for Mobile Devices</h3>
+                            <p class="publication-meta">
+                                <span class="publication-venue">ICML 2023</span>
+                                <span class="publication-authors">First Author</span>
+                            </p>
+                            <p class="publication-description">
+                                Proposed privacy-preserving federated learning algorithm with formal privacy guarantees,
+                                deployed on 1M+ edge devices.
+                            </p>
+                            <div class="publication-links">
+                                <a href="#" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
+                                <a href="#" class="pub-link"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="pub-link"><i class="fas fa-quote-right"></i> Cite</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="research-metrics">
+                    <div class="metric-card">
+                        <i class="fas fa-file-alt"></i>
+                        <div class="metric-value">12</div>
+                        <div class="metric-label">Publications</div>
+                    </div>
+                    <div class="metric-card">
+                        <i class="fas fa-quote-right"></i>
+                        <div class="metric-value">450+</div>
+                        <div class="metric-label">Citations</div>
+                    </div>
+                    <div class="metric-card">
+                        <i class="fas fa-star"></i>
+                        <div class="metric-value">5k+</div>
+                        <div class="metric-label">GitHub Stars</div>
+                    </div>
+                    <div class="metric-card">
+                        <i class="fas fa-users"></i>
+                        <div class="metric-value">15+</div>
+                        <div class="metric-label">Collaborations</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">04.</span>
+                Experience
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022 - Present</div>
+                        <h3 class="timeline-title">Senior Machine Learning Engineer</h3>
+                        <h4 class="timeline-company">Tech Company Inc.</h4>
+                        <p class="timeline-description">
+                            Leading ML initiatives for computer vision products serving 10M+ users.
+                            Architected and deployed scalable ML infrastructure on cloud platforms.
+                        </p>
+                        <ul class="timeline-achievements">
+                            <li>Improved model accuracy by 25% through novel architecture design</li>
+                            <li>Reduced inference latency by 60% using model optimization techniques</li>
+                            <li>Led team of 5 engineers in developing MLOps best practices</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span>PyTorch</span>
+                            <span>AWS</span>
+                            <span>Kubernetes</span>
+                            <span>MLflow</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2020 - 2022</div>
+                        <h3 class="timeline-title">Machine Learning Engineer</h3>
+                        <h4 class="timeline-company">AI Startup</h4>
+                        <p class="timeline-description">
+                            Developed NLP models for document understanding and information extraction.
+                            Built end-to-end ML pipelines from data collection to production deployment.
+                        </p>
+                        <ul class="timeline-achievements">
+                            <li>Created custom NER system achieving 94% F1 score on domain-specific data</li>
+                            <li>Implemented real-time inference API handling 10K requests/minute</li>
+                            <li>Published 3 papers at top-tier ML conferences</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span>Transformers</span>
+                            <span>Docker</span>
+                            <span>GCP</span>
+                            <span>FastAPI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2018 - 2020</div>
+                        <h3 class="timeline-title">Data Scientist</h3>
+                        <h4 class="timeline-company">Analytics Corp</h4>
+                        <p class="timeline-description">
+                            Developed predictive models for business intelligence and recommendation systems.
+                            Performed large-scale data analysis and visualization for stakeholders.
+                        </p>
+                        <ul class="timeline-achievements">
+                            <li>Built recommendation system increasing user engagement by 35%</li>
+                            <li>Automated reporting pipeline saving 20 hours/week of manual work</li>
+                            <li>Mentored junior data scientists on ML best practices</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span>Scikit-learn</span>
+                            <span>Pandas</span>
+                            <span>SQL</span>
+                            <span>Tableau</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">05.</span>
+                Get In Touch
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's collaborate on your next ML project</h3>
+                    <p>
+                        I'm always interested in hearing about new opportunities, research collaborations,
+                        or just having a conversation about machine learning and AI.
+                    </p>
+                    <div class="contact-methods">
+                        <a href="mailto:your.email@example.com" class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>your.email@example.com</span>
+                        </a>
+                        <a href="https://linkedin.com/in/yourprofile" class="contact-method" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                            <span>linkedin.com/in/yourprofile</span>
+                        </a>
+                        <a href="https://github.com/yourprofile" class="contact-method" target="_blank">
+                            <i class="fab fa-github"></i>
+                            <span>github.com/yourprofile</span>
+                        </a>
+                        <a href="https://twitter.com/yourhandle" class="contact-method" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                            <span>@yourhandle</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>Designed & Built with <span class="heart">❤</span> using modern web technologies</p>
+                    <p class="copyright">&copy; 2024 ML Engineer Portfolio. All rights reserved.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/yourprofile" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/yourprofile" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com/yourhandle" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="mailto:your.email@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
